@@ -1,7 +1,16 @@
 # IAMultivistaScripts
 
-Code and results for the paper "MultiView Stacking: A Semantic Feature-View Ensemble for IoT Network
-Intrusion Detection" (CIC IoT-DIAD 2024, flow-based features).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24886266.svg)](https://doi.org/10.5281/zenodo.24886266)
+
+Code and results for the paper "Semantic MultiView Stacking for IoT Network Intrusion Detection"
+(CIC IoT-DIAD 2024, flow-based features).
+
+## How to cite
+
+Release v1.0.0, the version used in the paper, is archived on Zenodo:
+https://doi.org/10.5281/zenodo.24886266. The DOI 10.5281/zenodo.24886265 always resolves to the
+latest release. Citation metadata for the code and the paper is in `CITATION.cff` (GitHub shows it
+under "Cite this repository").
 
 ## Data
 
