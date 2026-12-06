@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software release."
+title: "IAMultivistaScripts: Semantic MultiView Stacking for IoT Network Intrusion Detection (official implementation)"
+type: software
+license: MIT
+repository-code: "https://github.com/ssantiago065/IAMultivistaScripts"
+version: "1.0.0"
+date-released: "2026-12-06"
+doi: "10.5281/zenodo.24886266"
+keywords:
+  - intrusion detection
+  - Internet of Things
+  - multi-view learning
+  - stacking ensemble
+  - CIC IoT-DIAD 2024
+authors:
+  - family-names: "Sánchez Salazar"
+    given-names: "Sergio Santiago"
+    affiliation: "Tecnologico de Monterrey"
+    orcid: "https://orcid.org/0009-0001-1293-8296"
+  - family-names: "Feng Wu"
+    given-names: "Mario"
+    affiliation: "Tecnologico de Monterrey"
+    orcid: "https://orcid.org/0009-0001-2454-2758"
+  - family-names: "Valderrábano García"
+    given-names: "Luis Fernando"
+    affiliation: "Tecnologico de Monterrey"
+    orcid: "https://orcid.org/0009-0005-9870-7358"
+  - family-names: "Sainz Lizarraga"
+    given-names: "Guillermo"
+    affiliation: "Tecnologico de Monterrey"
+    orcid: "https://orcid.org/0009-0004-6020-0669"
+preferred-citation:
+  type: article
+  title: "Semantic MultiView Stacking for IoT Network Intrusion Detection"
+  status: submitted
+  year: 2026
+  authors:
+    - family-names: "Feng Wu"
+      given-names: "Mario"
+      orcid: "https://orcid.org/0009-0001-2454-2758"
+    - family-names: "Sánchez Salazar"
+      given-names: "Sergio Santiago"
+      orcid: "https://orcid.org/0009-0001-1293-8296"
+    - family-names: "Valderrábano García"
+      given-names: "Luis Fernando"
+      orcid: "https://orcid.org/0009-0005-9870-7358"
+    - family-names: "Sainz Lizarraga"
+      given-names: "Guillermo"
+      orcid: "https://orcid.org/0009-0004-6020-0669"
+    - family-names: "Garcia-Ceja"
+      given-names: "Enrique"
+      orcid: "https://orcid.org/0000-0001-6864-8557"
+    - family-names: "Pérez-Díaz"
+      given-names: "Jesús-Arturo"
+      orcid: "https://orcid.org/0000-0002-7678-5487"
